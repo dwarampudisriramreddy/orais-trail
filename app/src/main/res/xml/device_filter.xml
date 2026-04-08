@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Video Class (UVC) cameras -->
+    <!-- This filter matches all USB Video Class devices -->
+    <usb-device class="14" subclass="1" protocol="0" />
+    <usb-device class="14" subclass="2" protocol="0" />
+
+    <!--
+    If you know your specific intraoral camera's Vendor ID and Product ID,
+    you can add specific filters like this:
+
+    <usb-device vendor-id="XXXX" product-id="YYYY" />
+
+    To find your camera's IDs:
+    1. Connect your USB camera to the device
+    2. Run: adb shell lsusb
+    3. Look for your camera in the list
+    4. The format is: Bus XXX Device XXX: ID VVVV:PPPP
+       Where VVVV is vendor-id and PPPP is product-id (in hexadecimal)
+    5. Convert hex to decimal for the XML, or use hex format: vendor-id="0xVVVV"
+
+    Example for a generic UVC camera:
+    <usb-device vendor-id="0x046d" product-id="0x0825" />
+    -->
+</resources>

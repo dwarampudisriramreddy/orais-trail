@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1065686812719",
+    "project_id": "orai-s",
+    "storage_bucket": "orai-s.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1065686812719:android:f2c950808f95e7aefb9eda",
+        "android_client_info": {
+          "package_name": "com.ram.orais"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1065686812719-le76s9dt88r01iak0sas8p7irscs18ko.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ram.orais",
+            "certificate_hash": "ce4a6fbd8ddfeba9a44e3fe81c5511c9f1bcb9d8"
+          }
+        },
+        {
+          "client_id": "1065686812719-19heqsp4soqj5ab4d5th4m9milrca7fe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX1wIbUU2Eg7nqSr5tl3JmT2WSCc9DGBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1065686812719-19heqsp4soqj5ab4d5th4m9milrca7fe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
